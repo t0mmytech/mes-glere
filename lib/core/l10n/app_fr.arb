@@ -1,0 +1,164 @@
+{
+  "@@locale": "fr",
+  "appName": "My Cycle",
+  "dashboardTitle": "Tableau de bord",
+  "calendarTitle": "Calendrier",
+  "historyTitle": "Historique",
+  "settingsTitle": "Paramètres",
+
+  "dashboardCycleDay": "Jour {day} de votre cycle",
+  "@dashboardCycleDay": {
+    "placeholders": {
+      "day": { "type": "int" }
+    }
+  },
+  "dashboardNextPeriod": "Prochaines règles dans {days} jours",
+  "@dashboardNextPeriod": {
+    "placeholders": {
+      "days": { "type": "int" }
+    }
+  },
+  "dashboardNextPeriodTomorrow": "Prochaines règles demain",
+  "dashboardNextPeriodToday": "Règles prévues aujourd'hui",
+  "dashboardLogToday": "Saisir aujourd'hui",
+
+  "phaseMenstrual": "Phase menstruelle",
+  "phaseFollicular": "Phase folliculaire",
+  "phaseOvulation": "Ovulation",
+  "phaseLuteal": "Phase lutéale",
+
+  "logTitle": "Saisie du jour",
+  "logMood": "Humeur",
+  "logFlow": "Flux",
+  "logSymptoms": "Symptômes",
+  "logTemperature": "Température",
+  "logEnergy": "Énergie",
+  "logIntimacy": "Intimité",
+  "logCervicalMucus": "Glaire cervicale",
+  "logNotes": "Notes",
+  "logSave": "Enregistrer",
+  "logSaved": "Enregistré avec succès",
+
+  "flowNone": "Aucun",
+  "flowSpotting": "Spotting",
+  "flowLight": "Léger",
+  "flowMedium": "Moyen",
+  "flowHeavy": "Abondant",
+
+  "moodTerrible": "Terrible",
+  "moodBad": "Mal",
+  "moodOkay": "Correct",
+  "moodGood": "Bien",
+  "moodGreat": "Super",
+
+  "symptomCramps": "Crampes",
+  "symptomHeadache": "Maux de tête",
+  "symptomBloating": "Ballonnements",
+  "symptomBackPain": "Mal de dos",
+  "symptomBreastTenderness": "Sensibilité poitrine",
+  "symptomAcne": "Acné",
+  "symptomFatigue": "Fatigue",
+  "symptomNausea": "Nausées",
+  "symptomInsomnia": "Insomnie",
+  "symptomCravings": "Fringales",
+  "symptomDizziness": "Vertiges",
+  "symptomHotFlashes": "Bouffées de chaleur",
+
+  "mucusDry": "Sec",
+  "mucusSticky": "Collant",
+  "mucusCreamy": "Crémeux",
+  "mucusWatery": "Aqueux",
+  "mucusEggWhite": "Blanc d'œuf",
+
+  "onboardingWelcomeTitle": "Bienvenue sur My Cycle",
+  "onboardingWelcomeSubtitle": "Votre compagnon de suivi menstruel",
+  "onboardingLastPeriodTitle": "Quand ont commencé vos dernières règles ?",
+  "onboardingCycleLengthTitle": "Quelle est la durée habituelle de votre cycle ?",
+  "onboardingCycleLengthSubtitle": "{days} jours",
+  "@onboardingCycleLengthSubtitle": {
+    "placeholders": {
+      "days": { "type": "int" }
+    }
+  },
+  "onboardingGoalTitle": "Quel est votre objectif ?",
+  "onboardingGoalTracking": "Suivi du cycle",
+  "onboardingGoalTrackingDesc": "Suivre mes règles et symptômes",
+  "onboardingGoalConception": "Conception",
+  "onboardingGoalConceptionDesc": "Identifier ma fenêtre de fertilité",
+  "onboardingGoalContraception": "Contraception naturelle",
+  "onboardingGoalContraceptionDesc": "Éviter les jours fertiles",
+  "onboardingNext": "Suivant",
+  "onboardingStart": "Commencer",
+
+  "pinSetupTitle": "Créer votre code PIN",
+  "pinSetupConfirm": "Confirmer votre code PIN",
+  "pinEnterTitle": "Entrer votre code PIN",
+  "pinBiometric": "Utiliser la biométrie",
+  "pinError": "Code PIN incorrect",
+  "pinMismatch": "Les codes PIN ne correspondent pas",
+
+  "settingsLanguage": "Langue",
+  "settingsNotifications": "Notifications",
+  "settingsChangePin": "Changer le code PIN",
+  "settingsBiometric": "Authentification biométrique",
+  "settingsAbout": "À propos",
+  "settingsSubscription": "Abonnement",
+  "settingsVersion": "Version {version}",
+  "@settingsVersion": {
+    "placeholders": {
+      "version": { "type": "String" }
+    }
+  },
+
+  "notifPeriodReminder": "Rappel des règles",
+  "notifPeriodReminderDesc": "{days} jours avant",
+  "@notifPeriodReminderDesc": {
+    "placeholders": {
+      "days": { "type": "int" }
+    }
+  },
+  "notifDailyLog": "Saisie quotidienne",
+  "notifDailyLogDesc": "Rappel à {time}",
+  "@notifDailyLogDesc": {
+    "placeholders": {
+      "time": { "type": "String" }
+    }
+  },
+  "notifPill": "Rappel pilule",
+  "notifFertility": "Alerte fertilité",
+
+  "historyAverageCycle": "Cycle moyen",
+  "historyAveragePeriod": "Règles moyennes",
+  "historyDays": "{days} jours",
+  "@historyDays": {
+    "placeholders": {
+      "days": { "type": "int" }
+    }
+  },
+  "historyTotalCycles": "Cycles enregistrés",
+  "historyStats": "Statistiques",
+  "historyNoCycles": "Aucun cycle enregistré",
+
+  "fertileWindow": "Fenêtre de fertilité",
+  "ovulationDay": "Jour d'ovulation",
+  "predictionConfidenceHigh": "Prédiction fiable",
+  "predictionConfidenceMedium": "Prédiction modérée",
+  "predictionConfidenceLow": "Prédiction approximative",
+
+  "subscriptionTitle": "Abonnement My Cycle",
+  "subscriptionPrice": "1,49 € / mois",
+  "subscriptionFeatures": "Accès à toutes les fonctionnalités",
+  "subscriptionSubscribe": "S'abonner",
+  "subscriptionRestore": "Restaurer l'achat",
+  "subscriptionActive": "Abonnement actif",
+  "subscriptionExpired": "Abonnement expiré",
+
+  "cancel": "Annuler",
+  "save": "Enregistrer",
+  "delete": "Supprimer",
+  "confirm": "Confirmer",
+  "today": "Aujourd'hui",
+  "languageFr": "Français",
+  "languageEn": "English",
+  "languageEs": "Español"
+}
